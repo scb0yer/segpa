@@ -1,0 +1,148 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pourcentages — Maths 4e</title><style>
+:root{font-family:Arial,sans-serif;color:#eaf2ff;background:#071327}*{box-sizing:border-box}body{margin:0;padding:22px 12px}main{max-width:1020px;margin:auto}h1{font-size:clamp(1.5rem,4vw,2.3rem);margin:8px 0}p{line-height:1.5}.muted{color:#b7c4d9}.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.tabs button,.action{border:1px solid #fb923c;background:#1c263b;color:#fff;border-radius:12px;padding:12px 16px;font-weight:700;cursor:pointer}.tabs button.active,.action.primary{background:#fb923c;color:#192132}.layout{display:block;max-width:790px;margin:auto}.panel{background:#111d32;border:1px solid #334c70;border-radius:18px;padding:20px}.series{font-size:1.25rem;font-weight:700;line-height:1.9;letter-spacing:.4px;color:#fdba74}.help{background:#1d304c;padding:12px;border-radius:10px;margin:12px 0}.answer{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.answer input{min-width:130px;max-width:200px;flex:1;padding:13px;font-size:1.2rem;border-radius:10px;border:2px solid #b4c5de;background:white;color:#142036}.feedback{min-height:45px;margin-top:14px;font-weight:700}.calc{background:#9bc9bb;color:#1b3836;border:3px solid #79a99d;border-radius:30px;padding:17px 14px 20px;box-shadow:inset 0 3px #d0e9df,0 12px 30px #0005}.brand{font-size:19px;font-weight:900;margin:2px 12px 8px}.brand small{display:block;font-size:11px;font-weight:400}.screen{background:#c9d7c8;border:5px solid #698e82;border-radius:8px;min-height:112px;padding:10px;overflow-wrap:anywhere;box-shadow:inset 0 3px 8px #0003;font-family:monospace}.screen .expr{font-size:17px;min-height:30px}.screen .res{text-align:right;font-size:25px;font-weight:bold;min-height:30px}.screen .hint{font-size:10px;color:#41594b}.pad{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-top:18px}.key{min-height:44px;border-radius:50%;border:1px solid #849f98;background:#f9fbfb;color:#223634;font-weight:800;font-size:19px;box-shadow:0 3px 0 #6d9288;cursor:pointer;touch-action:manipulation}.key:active{transform:translateY(2px);box-shadow:none}.key.special{background:#d6e6e2;font-size:13px}.key.blue{background:#078ec0;color:white}.key.exe{background:#fff;font-size:14px}.key.wide{grid-column:span 2;border-radius:22px}.history{max-height:190px;overflow:auto;font-size:13px;margin-top:12px}.history div{padding:5px;border-bottom:1px solid #b1d2c7}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}button:disabled{opacity:.45;cursor:not-allowed}@media(max-width:720px){.layout{grid-template-columns:1fr}.calc{max-width:370px;margin:auto}.panel{padding:15px}} 
+.exercise-stack{display:flex;flex-direction:column;align-items:center;gap:14px;margin:20px auto 0}.exercise-stack .calc{width:min(100%,355px)}.exercise-stack>h3{align-self:center;margin:6px 0 0}.exercise-stack>.answer{justify-content:center;width:100%}.exercise-stack>.feedback{width:100%;text-align:center}.exercise-stack>.actions{justify-content:center}.exercise-stack>p{max-width:540px;text-align:center}.panel>#question,.panel>#series,.panel>#title,.panel>#progress{text-align:center}.panel>#helpBtn{display:block;margin:12px auto}.answer input{max-width:200px}.key:focus-visible{outline:3px solid #075985;outline-offset:2px} .history{color:#203d39}[hidden]{display:none!important}main{max-width:1040px}.panel{padding:22px;min-width:0}.work{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:22px;align-items:start}.tabs button,.action{font-size:15px}.tabs{margin:18px 0}.calc{width:100%;max-width:355px;margin:0 auto}.pad{gap:8px}.key{border-radius:16px}.history{max-height:105px}h2{font-size:22px;margin:15px 0 8px}#question{font-size:17px;margin:8px 0 14px}#series svg{display:block;width:100%;max-width:365px;margin:0 auto;background:#f6f9ff;border-radius:12px}small{font-size:12px;color:#b7c4d9}.brand small{color:#1b3836}table{width:100%;border-collapse:collapse;table-layout:fixed;margin:18px 0}td,th{border:1px solid #536988;padding:11px 3px;text-align:center}th{width:37%;background:#20334f;font-size:14px}td{font-size:18px;color:#ffbf87;font-weight:bold}#fields>label{display:flex;align-items:center;gap:10px;margin:10px 0;font-weight:bold}#fields input:not([type=radio]){width:34%;margin-left:auto;font-size:18px;padding:10px;border:2px solid #b2c7dc;border-radius:9px;color:#172135;background:white;opacity:1}#fields span{min-width:55px}fieldset{border:1px solid #536988;border-radius:10px;margin:15px 0;padding:12px}fieldset label{display:inline-block;margin-right:20px;cursor:pointer}input[type=radio]{accent-color:#ff943e;width:18px;height:18px;vertical-align:middle}#fields input.good{background:#d7ffe6}#fields input.bad{background:#ffdfcd}.feedback{min-height:0;line-height:1.55}.actions{align-items:center}.help{line-height:1.5}progress{width:100%;accent-color:#fb923c;height:9px}#progress{scroll-margin:20px}button:hover{filter:brightness(1.09)}button:focus-visible,input:focus-visible{outline:3px solid #65bfff;outline-offset:3px}#reset{border-color:#516784;color:#c4d3e6;font-size:13px}.note{font-size:13px;text-align:center;line-height:1.5}@media(max-width:800px){.work{grid-template-columns:1fr}.panel{padding:14px}.tabs button{flex:1 1 200px}body{padding:14px 10px}.pad{gap:6px}.key{min-width:0;padding:3px}.calc{padding:12px}.tabs{gap:7px}.actions{gap:7px}#fields>label{font-size:14px;gap:5px}#fields span{min-width:42px}th{font-size:12px}td{font-size:16px}}</style></head>
+<body><main><header><div class="muted">MATHÉMATIQUES · 4e</div><h1>Pourcentages <span style="color:#fb923c">— entraînement</span></h1></header>
+<nav class="tabs"><button class="active" aria-pressed="true" data-mode="0">01 · Calculer un pourcentage</button><button data-mode="1" aria-pressed="false">02 · Calculer une quantité</button></nav>
+<div class="work"><section class="panel"><div id="progress" class="muted"></div><progress id="bar" max="10" aria-label="Progression"></progress><h2 id="title"></h2><p id="question"></p><div id="series"></div><button id="helpBtn" class="action">Afficher une aide</button><div class="help" id="help" hidden></div>
+<form id="form"><div id="fields"></div><div class="actions"><button id="validate" class="action primary">Valider</button><button type="button" class="action primary" id="next" hidden></button><button id="reset" type="button" class="action">Recommencer la série</button></div><div class="feedback" id="feedback" role="status"></div></form></section>
+<aside><section class="calc" aria-label="Calculatrice virtuelle"><div class="brand">CASIO <small>fx-92+ · calculatrice d'entraînement</small></div><div class="screen"><div class="hint">Calcul</div><div id="expression" class="expr">0</div><div id="result" class="res"></div><div class="hint">EXE pour calculer · ANS pour réutiliser</div></div><div class="pad" id="pad"></div><div class="history"><strong>Historique</strong><div id="history"></div></div></section><p class="muted note">Pour un carré, tape le nombre puis x². Pour une racine, appuie sur √ puis tape ton calcul. Utilise ) pour sortir de la racine ou EXE pour obtenir le résultat.</p></aside></div></main>
+<script>(()=>{'use strict';const topic=6,modes=['Calculer un pourcentage', 'Calculer une quantité'];
+const $=id=>document.getElementById(id),pick=a=>a[Math.floor(Math.random()*a.length)],fr=n=>String(+n.toFixed(8)).replace('.',',');
+function mix(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let mode=0,index=0,score=0,questions=[],answered=false,expr='',last=null,history=[],justExecuted=false;
+const totals=[20,25,30,40,50,60,75,80,90,120,150,160,200,240],rates=[10,15,20,25,30,35,40,45,50,60,70,75,80];
+function table(rows){return '<table>'+rows.map(r=>'<tr>'+r.map((v,j)=>j?'<td>'+v+'</td>':'<th scope="row">'+v+'</th>').join('')+'</tr>').join('')+'</table>'}
+function svg(desc,body){return '<svg role="img" aria-label="'+desc+'" viewBox="0 0 360 218" xmlns="http://www.w3.org/2000/svg">'+body+'</svg><small>Figure non réalisée à l’échelle</small>'}
+function seg(a,b,w=2){return '<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="#234869" stroke-width="'+w+'"/>'}
+function txt(x,y,s,ang=0){return '<text x="'+x+'" y="'+y+'" transform="rotate('+ang+' '+x+' '+y+')" text-anchor="middle" dominant-baseline="central" fill="'+(s==='?'?'#aa3e04':'#102b44')+'" font-size="'+(s==='?'?21:15)+'" font-weight="bold" stroke="#f6f9ff" stroke-width="5" paint-order="stroke">'+s+'</text>'}
+function label(a,b,dist,v,dim=false){
+ let dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy),nx=dy/l,ny=-dx/l,offset=(p,d)=>[p[0]+nx*d,p[1]+ny*d],p=offset(a,dist),q=offset(b,dist),angle=Math.atan2(dy,dx)*180/Math.PI;
+ if(angle>90)angle-=180;if(angle< -90)angle+=180;
+ return (dim?seg(p,q,1)+[p,q].map(r=>seg(offset(r,-4),offset(r,4),1)).join(''):'')+txt((p[0]+q[0])/2,(p[1]+q[1])/2,v==='?'?v:fr(v)+' cm',angle)
+}
+function make(i){
+ if(topic===6){
+ if(mode){
+  const pct=[50,50,10,10,25,25,20,20,75,75][i];
+  const total=i===0?140:pick([20,40,60,80,120,140,160,180]);
+  const part=total*pct/100;
+  const tip={50:'50 %, c’est la moitié.',25:'25 %, c’est un quart.',10:'10 %, c’est un dixième.',20:'20 %, c’est un cinquième.',75:'75 %, c’est trois quarts.'}[pct];
+  return {q:'Combien font '+pct+' % de '+total+' ?',fields:[['Ma réponse',part,'']],hint:tip+' 1. Multiplie '+total+' par '+pct+'. 2. Divise le résultat par 100.',sol:total+' × '+pct+' ÷ 100 = '+part+'. Donc '+pct+' % de '+total+' font '+part+'.'}
+ }
+ let pct=pick(rates),total=pick(totals.filter(n=>n*pct%100===0&&n*pct!==10000)),part=total*pct/100;
+ let [thing,kind]=pick([['billes','rouges'],['perles','bleues'],['cartes','vertes'],['pièces','jaunes']]);
+ return {q:'Un sac contient '+total+' '+thing+', dont '+part+' '+kind+'. Quel est le pourcentage de '+thing+' '+kind+' ?',fields:[['Pourcentage',pct,'%']],hint:'Divise le nombre de '+thing+' '+kind+' par le nombre total de '+thing+', puis multiplie par 100.',sol:part+' ÷ '+total+' × 100 = '+pct+' %.'}
+ }
+ if(topic===7){
+ let pct=pick([10,15,20,25,30,35,40,45,50,60,70,75]),k=pct/100,ns=mix([20,40,60,80,120,160,200]).filter(n=>n*pct!==10000).slice(0,3).sort((a,b)=>a-b),ps=ns.map(n=>n*pct/100);
+ if(!mode){
+ let same=flags[i];if(!same){let j=pick([0,1,2]);ps[j]+=ns[j]*.05;if(ps[j]===100)ps[j]-=ns[j]*.1}
+ let vals=ns.map((n,j)=>Math.round(ps[j]*100/n));
+ return {q:'Calcule le pourcentage de billes rouges dans chaque boîte. Le nombre de billes rouges est-il proportionnel au total ?',body:table([['Boîte','A','B','C'],['Total',...ns],['Billes rouges',...ps.map(fr)]]),fields:vals.map((v,j)=>['Boîte '+'ABC'[j],v,'%']),choice:same,hint:'Pour chaque boîte, calcule billes rouges ÷ total × 100. Compare les trois pourcentages.',sol:vals.map((v,j)=>fr(ps[j])+' ÷ '+ns[j]+' × 100 = '+v+' %').join(' · ')+'. '+(same?'Oui, les trois pourcentages sont égaux.':'Non, les pourcentages sont différents.')}
+ }
+ let top=flags[i],j=pick([0,1,2]),u=(j+1)%3,a=[...ns],b=[...ps],v=top?ns[j]:ps[j];(top?a:b)[j]='?';
+ return {q:'Ce tableau est proportionnel. Calcule le coefficient k qui permet de passer du total aux billes rouges, puis trouve le nombre manquant.',body:table([['Total',...a],['Billes rouges',...b]]),fields:[['Coefficient k',k,''],[top?'Total':'Billes rouges',v,'']],hint:'Dans une colonne complète, divise la partie par le total. Pour trouver la partie, multiplie le total par k. Pour retrouver le total, divise la partie par k.',sol:'k = '+ps[u]+' ÷ '+ns[u]+' = '+fr(k)+'. '+(top?ps[j]+' ÷ ':ns[j]+' × ')+fr(k)+' = '+v+'.'}
+ }
+ if(topic===8){
+ let [a,b,h]=triples[i], [A,B,C]=pick(['ABC','DEF','RST','KLM','GHI','PQR']),H=A+C,X=A+B,Y=B+C,target=mode?Y:H;
+ let p=[94,32],r=[94,178],s=[286,178],drawing=seg(p,r)+seg(r,s)+seg(s,p)+seg([94,164],[108,164])+seg([108,164],[108,178])+txt(91,16,A)+txt(80,190,B)+txt(300,185,C)+label(p,r,-26,a)+label(r,s,-20,mode?'?':b)+label(p,s,18,mode?h:'?');
+ let q=A+B+C+' est rectangle en '+B+'. Calcule '+target+'.';
+ return {q,body:svg(q+' '+X+' = '+a+' cm et '+(mode?H:Y)+' = '+(mode?h:b)+' cm.',drawing),fields:[[target+'²',mode?b*b:h*h,'cm²'],[target,mode?b:h,'cm']],hint:H+'² = '+X+'² + '+Y+'². '+(mode?'Enlève '+X+'² de chaque côté de l’égalité.':'Additionne les deux carrés.')+' Termine par la racine carrée.',sol:target+'² = '+(mode?h+'² − '+a:a+'² + '+b)+'² = '+(mode?b*b:h*h)+'. '+target+' = √'+(mode?b*b:h*h)+' = '+(mode?b:h)+' cm.'}
+ }
+ let k=pick([.25,.4,.5,.6,.75,.8]),options=Array.from({length:25},(_,j)=>j+6).filter(n=>Number.isInteger(n*k)&&n*k>=3),ab=pick(options),ac=pick(options.filter(n=>n!==ab)),am=ab*k,an=ac*k;
+ let A=[176,31],B=[100,187],C=[265,187],f=.43+(k-.25)*.46,M=[176-76*f,31+156*f],N=[176+89*f,31+156*f];
+ let pic=seg(A,B)+seg(A,C)+seg(B,C)+seg(M,N)+txt(176,14,'A')+txt(92,201,'B')+txt(274,201,'C')+txt(M[0]-13,M[1]+6,'M')+txt(N[0]+13,N[1]+6,'N')+label(A,B,-52,ab,true)+label(A,C,52,mode?'?':ac,true)+label(A,M,-15,am)+label(A,N,15,mode?an:'?');
+ let target=mode?'AC':'AN';
+ return {q:'M est sur [AB], N sur [AC] et (MN) est parallèle à (BC). Calcule k (petit ÷ grand), puis '+target+'.',body:svg('AM = '+am+' cm, AB = '+ab+' cm, '+(mode?'AN = '+an:'AC = '+ac)+' cm.',pic),fields:[['Coefficient k',k,''],[target,mode?ac:an,'cm']],hint:'k = AM ÷ AB = AN ÷ AC. '+(mode?'Pour retrouver le grand côté, divise AN par k.':'Pour trouver le petit côté, multiplie AC par k.'),sol:'k = '+am+' ÷ '+ab+' = '+fr(k)+'. '+target+' = '+(mode?an+' ÷ ':ac+' × ')+fr(k)+' = '+(mode?ac:an)+' cm.'}
+}
+let flags,triples;
+function newSet(){
+ flags=mix([true,true,true,true,true,false,false,false,false,false]);triples=mix([[3,4,5],[6,8,10],[5,12,13],[9,12,15],[8,15,17],[12,16,20],[7,24,25],[15,20,25],[10,24,26],[18,24,30],[20,21,29],[12,35,37]]);
+ questions=[];for(let i=0;i<10;i++){let q;do{q=make(i)}while(questions.some(p=>p.q===q.q&&p.body===q.body));questions.push(q)}
+ index=score=0;render()
+}
+function progress(){$('progress').textContent='Question '+(index+1)+' / 10   ·   Score '+score+' / 10';$('bar').value=index+Number(answered)}
+function render(){
+ let q=questions[index];answered=false;progress();$('title').textContent=modes[mode];$('question').textContent=q.q;$('series').innerHTML=q.body||'';$('help').textContent=q.hint;$('help').hidden=true;$('helpBtn').textContent='Afficher une aide';
+ $('fields').innerHTML=q.fields.map(([label,_,unit],j)=>'<label>'+label+'<input autocomplete="off" inputmode="decimal" id="a'+j+'"><span>'+unit+'</span></label>').join('')+(q.choice===undefined?'':'<fieldset><legend>Est-ce proportionnel ?</legend><label><input type="radio" name="choice" value="oui"> Oui</label><label><input type="radio" name="choice" value="non"> Non</label></fieldset>');
+ $('feedback').textContent='';$('next').hidden=true;$('validate').hidden=false;$('validate').disabled=false;
+ expr='';last=null;justExecuted=false;history=[];$('result').textContent='';drawCalc()
+}
+$('form').onsubmit=e=>{
+ e.preventDefault();if(answered)return;let q=questions[index],ok=true,feedback=$('feedback'),checks=[];
+ for(let j=0;j<q.fields.length;j++){let el=$('a'+j),raw=el.value.trim().replace(',','.');if(q.fields[j][2]==='%')raw=raw.replace(/%$/,'').trim();
+ if(!/^(?:\d+(?:\.\d+)?|\.\d+)$/.test(raw)){feedback.textContent='Écris un nombre dans chaque case.';el.focus();return}
+ checks.push(Math.abs(Number(raw)-q.fields[j][1])<1e-8)}
+ if(q.choice!==undefined){let option=document.querySelector('[name=choice]:checked');if(!option){feedback.textContent='Choisis Oui ou Non.';return}ok=(option.value==='oui')===q.choice}
+ checks.forEach((v,j)=>{$('a'+j).className=v?'good':'bad'});ok=ok&&checks.every(Boolean);answered=true;if(ok)score++;
+ document.querySelectorAll('#fields input').forEach(el=>el.disabled=true);$('validate').hidden=true;$('next').hidden=false;$('next').textContent=index===9?'Nouvelle série':'Question suivante →';progress();
+ feedback.textContent=(ok?'✓ Bonne réponse ! ':'À revoir. ')+q.sol+(index===9?' Série terminée, tu as obtenu '+score+' / 10.':'');feedback.style.color=ok?'#9eeac2':'#ffce99';$('next').focus({preventScroll:true});feedback.scrollIntoView({block:'nearest'})
+};
+$('next').onclick=()=>{if(!answered)return;if(index===9)newSet();else{index++;render()}$('progress').scrollIntoView({block:'start'})};
+$('reset').onclick=newSet;
+document.querySelectorAll('[data-mode]').forEach((b,j)=>b.onclick=()=>{if(mode===j)return;mode=j;document.querySelectorAll('[data-mode]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',x===b)});newSet()});
+$('helpBtn').onclick=()=>{$('help').hidden=!$('help').hidden;$('helpBtn').textContent=$('help').hidden?'Afficher une aide':'Masquer l’aide'};
+
+function drawCalc(){if(!history.length)$('feedback').style.color='';$('expression').textContent=expr||'0';$('history').innerHTML='';for(let i=history.length-1;i>=0;i--){let d=document.createElement('div');d.textContent=history[i];$('history').appendChild(d)}}
+function complete(input){
+ const stack=[];
+ for(let i=0;i<input.length;i++){
+  if(input[i]==='(')stack.push(input[i-1]==='√');
+  if(input[i]===')'){if(!stack.length)throw Error('Parenthèses incorrectes');stack.pop()}
+ }
+ if(stack.includes(false))throw Error('Ferme la parenthèse');
+ return input+')'.repeat(stack.length)
+}
+function parse(input){
+ let s=input.replace(/,/g,'.').replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-');
+ let t=s.match(/\d+(?:\.\d+)?(?:e[+-]?\d+)?|\.\d+|[√²()+*\/-]/g)||[];
+ if(t.join('')!==s)throw Error('Calcul invalide');
+ let i=0;
+ function atom(){
+  const x=t[i++];let v;
+  if(x==='+'||x==='-')return (x==='-'?-1:1)*atom();
+  if(x==='('||x==='√'){
+   if(x==='√'&&t[i++]!=='(')throw Error('Racine incomplète');
+   v=sum();if(t[i++]!==')')throw Error('Parenthèses incorrectes');
+   if(x==='√'){if(v<0)throw Error('Racine impossible');v=Math.sqrt(v)}
+  }else{
+   if(!Number.isFinite(Number(x)))throw Error('Calcul incomplet');
+   v=Number(x)
+  }
+  while(t[i]==='²'){i++;v=v*v}
+  return v
+ }
+ function product(){let v=atom();while(t[i]==='*'||t[i]==='/'){let op=t[i++],b=atom();if(op==='/'&&b===0)throw Error('Division par zéro');v=op==='*'?v*b:v/b}return v}
+ function sum(){let v=product();while(t[i]==='+'||t[i]==='-'){let op=t[i++],b=product();v=op==='+'?v+b:v-b}return v}
+ let v=sum();if(i!==t.length||!Number.isFinite(v))throw Error('Calcul invalide');return Number(v.toPrecision(12))
+}
+function calcKey(k){
+ const result=$('result'),number=v=>String(v).replace('.',','),ans=()=>last<0?'('+number(last)+')':number(last);
+ if(k==='EXE'){
+  if(!expr||justExecuted)return;
+  try{
+   const full=complete(expr),value=parse(full);
+   expr=full;last=value;justExecuted=true;
+   result.textContent=number(value);history.push(full+' = '+number(value));drawCalc()
+  }catch(e){result.textContent=e.message}
+  return
+ }
+ if(k==='AC')expr='';
+ else if(k==='DEL')expr=justExecuted?'':expr.slice(0,expr.endsWith('√(')?-2:-1);
+ else{
+  if(k==='ANS'&&last===null)return;
+  if(justExecuted){
+   if(k===')')return;
+   expr=['+','−','×','÷','x²'].includes(k)?ans():''
+  }
+  if(k==='x²'&&!/[0-9)²]$/.test(expr))return;
+  let token=k==='x²'?'²':k==='√'?'√(':k==='ANS'?ans():k;
+  if(expr.length+token.length>140)return;
+  expr+=token
+ }
+ justExecuted=false;result.textContent='';drawCalc()
+}
+const keys=[['AC','special'],['DEL','special'],['ANS','blue'],['(','special'],[')','special'],['7',''],['8',''],['9',''],['÷',''],['×',''],['4',''],['5',''],['6',''],['+',''],['−',''],['1',''],['2',''],['3',''],[',',''],['EXE','exe'],['0','wide'],['x²','blue'],['√','blue'],['.','special']];
+for(const [k,cls] of keys){let b=document.createElement('button');b.type='button';b.className='key '+cls;b.textContent=k;b.setAttribute('aria-label',k);b.onclick=()=>calcKey(k);$('pad').appendChild(b)}
+
+newSet();})();</script></body></html>

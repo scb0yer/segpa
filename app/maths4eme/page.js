@@ -28,6 +28,26 @@ const Maths4eme = () => {
       titre: "Statistiques",
       href: "/maths4eme/5-statistiques.html",
     },
+    {
+      numero: "06",
+      titre: "Calculer des pourcentages",
+      href: "/maths4eme/6-pourcentages.html",
+    },
+    {
+      numero: "07",
+      titre: "Proportionnalité",
+      href: "/maths4eme/7-proportionnalite.html",
+    },
+    {
+      numero: "08",
+      titre: "Pythagore",
+      href: "/maths4eme/8-pythagore.html",
+    },
+    {
+      numero: "09",
+      titre: "Thalès",
+      href: "/maths4eme/9-thales.html",
+    },
   ];
 
   return (
